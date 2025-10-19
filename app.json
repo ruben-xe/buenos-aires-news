@@ -11,8 +11,12 @@
       {
         "origin": "https://n"
       }
-    ]
+    ],
+    "expo-sqlite"
   ],
   "name": "Buenos-Aires-News",
-  "slug": "Buenos-Aires-News"
+  "slug": "Buenos-Aires-News",
+  "android": {
+    "package": "com.rubenxe.BuenosAiresNews"
+  }
 }

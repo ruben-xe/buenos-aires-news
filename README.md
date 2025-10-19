@@ -1,20 +1,22 @@
-# Expo Router and Tailwind CSS
+# Buenos Aires News
 
-Use [Expo Router](https://docs.expo.dev/router/introduction/) with [Nativewind](https://www.nativewind.dev/v4/overview/) styling.
+# Overview
+News app for Android
 
-## Launch your own
 
-[![Launch with Expo](https://github.com/expo/examples/blob/master/.gh-assets/launch.svg?raw=true)](https://launch.expo.dev/?github=https://github.com/expo/examples/tree/master/with-tailwindcss)
 
-## 🚀 How to use
+[Software Demo Video](https://youtu.be/TQkUhP0FBSQ)
 
-```sh
-npx create-expo-app -e with-tailwindcss
-```
+# Development Environment
 
-## Deploy
+React Native
+Expo
+SQLite
+NewsApi
 
-Deploy on all platforms with Expo Application Services (EAS).
+# Useful Websites
 
-- Deploy the website: `npx eas-cli deploy` — [Learn more](https://docs.expo.dev/eas/hosting/get-started/)
-- Deploy on iOS and Android using: `npx eas-cli build` — [Learn more](https://expo.dev/eas)
+{Make a list of websites that you found helpful in this project}
+* [EXPO](https://expo.dev/)
+* [React Native](https://reactnative.dev/)
+* [News API](https://newsapi.org/)
